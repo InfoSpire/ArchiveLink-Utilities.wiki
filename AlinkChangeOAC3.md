@@ -1,5 +1,4 @@
-# AlinkChangeOAC3 #
-Mass Change of "Links for Content Repositories"
+# Mass Change of "_Links for Content Repositories_" #
 
 ## Requirements ##
 + Netweaver ABAP Stack &ge; 4.6D
@@ -24,7 +23,37 @@ At a minimum the installation of the _**Core**_ components listed below is requi
 ### Optional (Z-TCode) ###
 
 ## Usage ##
-In order to create
+There are two modes in which the utility can be executed _**Test**_ and _**Update**_.
++ Test Selection
+<table style="width:100%">
+  <tr>
+    <th>Step</th>
+    <th>Screenshot</th>
+  </tr>
+  <tr>
+    <td>Enter Selection and choose _**Test Selection**_</td>
+    <td><img src="https://github.com/InfoSpire/ArchiveLink-Utilities/blob/master/Wiki_Resources/AlinkChangeOAC3/images/Test_Selection_Screen1.png" alt="Screen 1"></td>
+  </tr>
+  <tr>
+    <td>Result</td>
+    <td><img src="https://github.com/InfoSpire/ArchiveLink-Utilities/blob/master/Wiki_Resources/AlinkChangeOAC3/images/Test_Selection_Screen2.png" alt="Screen 2"></td>
+  </tr>
+</table>
++ Update Entries
+<table style="width:100%">
+  <tr>
+    <th>Step</th>
+    <th>Screenshot</th>
+  </tr>
+  <tr>
+    <td>Enter Selection and choose _**Update Entries**_</td>
+    <td><img src="https://github.com/InfoSpire/ArchiveLink-Utilities/blob/master/Wiki_Resources/AlinkChangeOAC3/images/Update_Selection_Screen1.png" alt="Screen 1"></td>
+  </tr>
+  <tr>
+    <td>Result</td>
+    <td><img src="https://github.com/InfoSpire/ArchiveLink-Utilities/blob/master/Wiki_Resources/AlinkChangeOAC3/images/Update_Selection_Screen2.png" alt="Screen 2"></td>
+  </tr>
+</table>
 
 ## Additional ##
 
