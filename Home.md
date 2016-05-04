@@ -12,7 +12,7 @@ Each utility provides new or improved functionality for its corresponding task. 
     <th>Purpose</th> 
   </tr>
   <tr>
-    <td>[AlinkChangeOAC3](https://github.com/InfoSpire/ArchiveLink-Utilities/wiki/AlinkChangeOAC3)</td>
+    <td><a href="https://github.com/InfoSpire/ArchiveLink-Utilities/wiki/AlinkChangeOAC3">AlinkChangeOAC3</a></td>
     <td>Used to mass modify TCode OAC3 Records.</td> 
   </tr>
   <tr>
