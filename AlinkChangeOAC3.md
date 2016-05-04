@@ -27,3 +27,5 @@ In order to create
 ## Additional ##
 
 ## License ##
+The Apache License v2.0 is used for all development objects.
+[Apache License](../blob/master/AlinkChangeOAC3/LICENSE)
