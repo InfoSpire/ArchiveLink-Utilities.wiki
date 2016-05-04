@@ -6,7 +6,7 @@ Mass Change of "Links for Content Repositories"
 + Developer Access and Authorization
 
 ## Description ##
-This utility allows ArchiveLink Administrators to perform a mass change of the configuration that is typically managed through Transaction Code 'OAC3'.
+This utility allows ArchiveLink Administrators to perform a mass change of the configuration that is typically managed through Transaction Code (TC) _**OAC3**_.
 
 ## Use Cases ##
 + A business or technical event has necessitated the change of the Content Repository ID for a large block of _**Linkages**_.
