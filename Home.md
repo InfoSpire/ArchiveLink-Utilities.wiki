@@ -9,7 +9,8 @@ table, th, td {
 InfoSpire is pleased to release some great ArchiveLink Utilities that organizations can use to help make the management of their ArhiveLink implementations more efficient.
 
 ## Overview ##
-The utilities provided offer users of the SAP ArchiveLink platform the ability to better manage their implementations. Each of the utilities provides functionality that better enables the users capabilities for the corresponding task when compared to the standard mechanisms (or lack thereof) provided by SAP. Each utility is described within its own section of this Wiki.
+The utilities provided offer users of the SAP ArchiveLink platform the ability to better manage their implementations. 
+Each utility provides new or improved functionality for its corresponding task. In some cases, a given utility may be used to replace the standard mechanism used for executing the task and in other cases the utility provides functionality which does not exist in the standard.
 
 ## Utility List ##
 <table style="width:100%">
