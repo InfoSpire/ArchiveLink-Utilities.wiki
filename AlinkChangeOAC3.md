@@ -1,16 +1,18 @@
 # AlinkChangeOAC3 #
-Mass Change of "Links for Content Repositories
+Mass Change of "Links for Content Repositories"
 
 ## Requirements ##
-Netweaver ABAP Stack
-Developer Access and Authorization
++ Netweaver ABAP Stack &ge; 4.6D
++ Developer Access and Authorization
 
 ## Description ##
 This utility allows ArchiveLink Administrators to perform a mass change of the configuration that is typically managed through Transaction Code 'OAC3'.
 
 ## Use Cases ##
++ A business or technical event has necessitated the change of the Content Repository ID for a large block of _**Linkages**_.
 
 ## Installation ##
+At a minimum the installation of the _**Core**_ components listed below is required. If desired, an optional installation step can be taken in order to create a custom transaction code to allow the utility to be called directly.
 
 ### Core ###
 1. Execute TC _**SE80**_.
