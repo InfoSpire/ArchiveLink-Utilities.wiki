@@ -1,16 +1,8 @@
-<!---->
-<style>
-table, th, td {
-    border: 10px solid black;
-}
-
-</style>
-# Welcome to the ArchiveLink-Utilities wiki! #
 InfoSpire is pleased to release some great ArchiveLink Utilities that organizations can use to help make the management of their ArhiveLink implementations more efficient.
 
 ## Overview ##
-The utilities provided offer users of the SAP ArchiveLink platform the ability to better manage their implementations. 
-Each utility provides new or improved functionality for its corresponding task. In some cases, a given utility may be used to replace the standard mechanism used for executing the task and in other cases the utility provides functionality which does not exist in the standard.
+The utilities provided here offer users of the SAP ArchiveLink platform the ability to better manage their implementations. 
+Each utility provides new or improved functionality for its corresponding task. This implies that a utility can be used in place of the standard SAP function typically used for executing the task or in the case there is no standard function, the utility provides new functionality to facilitate the processing of the task.
 
 ## Utility List ##
 <table style="width:100%">
