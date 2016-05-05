@@ -40,7 +40,7 @@ There are two modes in which the utility can be executed _**Test**_ and _**Updat
     <th>Screenshot</th>
   </tr>
   <tr>
-    <td>Add Criteria:<ol type="I"><li>Selection<ul><li>Object Type</li><li>Document Type</li><li>Link Status Archive</li><li>Cont. Rep. - Old</li></ul></li><li>Update<ul><li>Cont. Rep. -New</li></ul></li><li>Run Mode<ul><li>_**Test Selection**_</li></ul></li></ol></td>
+    <td>Add Criteria:<ol><li>Selection<ul><li>Object Type</li><li>Document Type</li><li>Link Status Archive</li><li>Cont. Rep. - Old</li></ul></li><li>Update<ul><li>Cont. Rep. -New</li></ul></li><li>Run Mode<ul><li>_**Test Selection**_</li></ul></li></ol></td>
     <td><img src="https://github.com/InfoSpire/ArchiveLink-Utilities/blob/master/Wiki_Resources/AlinkChangeOAC3/images/Test_Selection_Screen1.png" alt="Screen 1"></td>
   </tr>
   <tr>
